@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=yes,target-densitydpi=medium-dpi">
+<meta name="robots" content="noindex,nofollow"/>
+<link rel="stylesheet" type="text/css" href="../../style.css" charset="UTF-8" />
+<link rel="stylesheet" href="../../drawing_note.css">
+<script type="text/JavaScript" src="../../function.js"></script>
+<script type="text/JavaScript" src="../../signature_pad.umd.min.js"></script>
+<script type="text/JavaScript" src="../../drawing_note.js"></script>
+</head>
+<body onContextmenu = "return false" ondragstart = "return false" onSelectstart = "return false">
+
+<div class="post_ct" id="viewTypeSelector">
+<p>②</p>
+<p class="mb15">매월 말 A원씩 적립하여 n개월 후 미래가치<span class="mrs mrl3">(목표금액)</span>를 만들려고 할 때, 매월 말 적립해야 하는 금액<span class="trs mrl3">(χ)</span>은 다음과 같이 구한다.</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td ebg">
+<p class="mb5">χ = 미래가치 × 감채기금계수</p>
+<p>미래가치 = χ / 감채기금계수</p>
+</td></tr>
+</table>
+<br>
+<iframe src="../ref/감채기금계수.html" frameborder="0" width="100%" height="0px" onload="autoResize(this)" scrolling="no"></iframe>
+<br>
+<p class="mb15">그런데 문제에서는 매월 말이 아니라 매월 초에 적립하므로</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td obg">
+매월 말에 적립하는 것보다 모든 불입금이 한 달씩 더 먼저 입금되어 이자가 1개월치 더 붙게 된다.
+</td></tr>
+</table>
+<br>
+<p class="mb15">따라서 미래가치에 (1 + r)이 한 번 더 곱해지게 된다.</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td ebg">
+<p class="mb5">미래가치 = (χ / 감채기금계수) × (1 + r)</p>
+<p class="mb5">미래가치 / (1 + r) = χ / 감채기금계수</p>
+<p class="mb5">χ = 감채기금계수 × 미래가치 / (1 + r)</p>
+<p>χ = r / (1 + r)ⁿ - 1 × 미래가치 / (1 + r) --- <span class="c88">㉠</span></p>
+</td></tr>
+</table>
+<br>
+<p class="ml5 mb15"><span class="sb dp">■</span><span class="dp1">주어진 조건</span></p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td obg">
+<p class="mb5"><span class="sb1 dp">●</span><span class="dp1">목표금액<span class="mrs ml3">(미래가치)</span> 1억원</span></p>
+<p class="mb5"><span class="sb1 dp">●</span><span class="dp1">연 5%의 월 이자율<span class="trs ml3">(r)</span> = 0.05/12개월</span></p>
+<p><span class="sb1 dp">●</span><span class="dp1">총 적립 개월수<span class="trs ml3">(n)</span> = 10년 × 12개월</span></p>
+</td></tr>
+</table>
+<br>
+<p class="mb15">따라서, ㉠에 주어진 조건을 대입하면</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td">
+<img src="q_g_37_33_2.PNG" style="max-width: 100%">
+</td></tr>
+</table>
+<br>
+<br>
+</div>
+
+<iframe src="../../index.html" frameborder="0" width="0px" height="0px" onload="autoResize(this)" scrolling="no"></iframe>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=yes,target-densitydpi=medium-dpi">
+<meta name="robots" content="noindex,nofollow"/>
+<link rel="stylesheet" type="text/css" href="../../style.css" charset="UTF-8" />
+<link rel="stylesheet" href="../../drawing_note.css">
+<script type="text/JavaScript" src="../../function.js"></script>
+<script type="text/JavaScript" src="../../signature_pad.umd.min.js"></script>
+<script type="text/JavaScript" src="../../drawing_note.js"></script>
+</head>
+<body onContextmenu = "return false" ondragstart = "return false" onSelectstart = "return false" onLoad="setReSize()" onResize="setReSize()">
+
+<div class="post_ct" id="viewTypeSelector">
+<p class="mb5">④</p>
+<p class="mb15"><a href="#" onClick="i('④<br>'); t(); p(); MM_showHideLayers('Layer1','../ref/변이계수.html','show'); return false;">변이계수</a></p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td ebg">
+= 표준편차 / 기대수익률
+</td></tr>
+</table>
+<br>
+<p class="mb15">기대수익률은 다음과 같이 구한다.</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td obg">
+<p class="mb5">(호황 수익률 × 확률) + (불황 수익률 × 확률)</p>
+<p class="mb5">= (10% × 50%) + (6% × 50%)</p>
+<p class="mb5">= (0.1 × 0.5) + (0.06 × 0.5)</p>
+<p class="mb5">= 0.05 + 0.03 = <span class="blue">0.08</span></p>
+</td></tr>
+</table>
+<br>
+<p class="mb15">표준편차는 다음과 같이 구한다.</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td bc">
+<p class="mb5"><span class="dp">㉠</span><span class="dp1">각 상황의 수익률에서 기대수익률을 뺀 편차를 제곱한 뒤 확률을 곱해 분산을 구하고</span></p>
+<p><span class="dp">㉡</span><span class="dp1">여기에 제곱근을 씌워 표준편차를 구한다.</span></p>
+</td></tr>
+</table>
+<br>
+<p class="mb15">㉠ 분산</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td obg">
+<p class="mb5">(0.10 - 0.08)² × 0.5 + (0.06 - 0.08)² × 0.5</p>
+<p>= 0.0002 + 0.0002 = <span class="blue">0.0004</span></p>
+</td></tr>
+</table>
+<br>
+<p class="mb15">㉡ 표준편차</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td ebg" style="padding-top: 10px;">
+&radic;<span style="text-decoration:overline;">&nbsp;분산값&nbsp;</span> = &radic;<span style="text-decoration:overline;">&nbsp;0.0004&nbsp;</span> = <span class="blue">0.02</span>
+</td></tr>
+</table>
+<br>
+<p class="mb15">따라서, 변이계수는</p>
+<table class="tb f16" cellspacing="0">
+<tr><td class="td tcolor">
+0.02 / 0.08 = <span class="c99">0.25</span>
+</td></tr>
+</table>
+<br>
+<br>
+</div>
+		  
+<div id="Layer1">
+<div><iframe name="layer1" id="layer1" src='' frameborder="0" scrolling="yes" class="if_pd" onload="ins('layer1','t',ia); tcolor('layer1',ta); pcolor('layer1',pa); bcMode()"></iframe></div>
+<div class="div_style"><a href="#" onClick="MM_showHideLayers('Layer1','','hide'); return false;" style="text-decoration:none"><span style="color:#009688">×</span></a></div>
+</div>
+
+<iframe src="../../index.html" frameborder="0" width="0px" height="0px" onload="autoResize(this)" scrolling="no"></iframe>
+</body>
+</html>

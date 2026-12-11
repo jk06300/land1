@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=yes,target-densitydpi=medium-dpi">
+<meta name="robots" content="noindex,nofollow"/>
+<link rel="stylesheet" type="text/css" href="../../style.css" charset="UTF-8" />
+<style type="text/css">
+.w {width:100%}
+.w1 {padding-right:15px;padding-top:10px;vertical-align:top}
+.w2 {padding-left:5px;padding-top:10px;width:32%;vertical-align:top;text-align: center}
+.pb {padding-bottom:5px;border-bottom-style:solid;border-bottom-width:1px;border-bottom-color:#464646}
+#layer{display:none}
+</style>
+<link rel="stylesheet" href="../../drawing_note.css">
+<script type="text/JavaScript" src="../../function.js"></script>
+<script type="text/JavaScript" src="../../jquery-3.4.1.min.js"></script>
+<script type="text/JavaScript" src="../../signature_pad.umd.min.js"></script>
+<script type="text/JavaScript" src="../../drawing_note.js"></script>
+<script type="text/javascript">
+var ID = "";
+function idValue(n) {ID = n;}
+</script>
+</head>
+<body onContextmenu = "return false" ondragstart = "return false" onSelectstart = "return false">
+<div class="post_ct " id="viewTypeSelector">
+<p><span id="snum"></span><span id="tag"></span></p>
+<p><b>A가 투자하려는 부동산 투자안의 총투자수익률은 10%이고, 차입금리는 6%이다. 만약 총투자액 대비 차입금 비율을 50%</b><span class="trs mrl3">(ㄱ)</span><b>, 60%</b><span class="trs mrl3">(ㄴ)</span><b>, 75%</b><span class="trs mrl3">(ㄷ)</span><b>로 가정할 경우, 각 투자안에 대한 지분투자수익률은 얼마인가?</b> <span class="qrs">(단, 세금은 고려하지 않으며, 주어진 조건에 한함)</span></p>
+<p style="margin-bottom:-15px;"><br></p>
+<table class="w f16" cellspacing="0">
+  <tr>
+    <td class="w1">&nbsp;&nbsp;&nbsp;</td>
+    <td class="w2 pb">ㄱ</td>
+    <td class="w1"></td>
+    <td class="w2 pb">ㄴ</td>
+    <td class="w1"></td>
+    <td class="w2 pb">ㄷ</td>
+  </tr>
+  </table>
+<table id="ip1" class="w f16" cellspacing="0">
+<tr>
+    <td class="w1"><font id="i1"></font><span class="ei" onMouseDown="PopLayer.Action(this,'layer'); idValue('i1');">①</span></td>
+    <td class="w2">13%</td>
+    <td class="w1"></td>
+    <td class="w2">15%</td>
+    <td class="w1"></td>
+    <td class="w2">21%</td>
+  </tr>
+  <tr>
+    <td colspan="6"><span onMouseDown="memoEdit();" id="mi1"></span></td>
+  </tr>
+  </table>
+<table id="ip2" class="w f16" cellspacing="0">
+<tr>
+    <td class="w1"><font id="i2"></font><span class="ei" onMouseDown="PopLayer.Action(this,'layer'); idValue('i2');">②</span></td>
+    <td class="w2">14%</td>
+    <td class="w1"></td>
+    <td class="w2">15%</td>
+    <td class="w1"></td>
+    <td class="w2">22%</td>
+  </tr>
+  <tr>
+    <td colspan="6"><span onMouseDown="memoEdit();" id="mi2"></span></td>
+  </tr>
+  </table>
+<table id="ip3" class="w f16" cellspacing="0">
+<tr>
+    <td class="w1"><font id="i3"></font><span class="ei" onMouseDown="PopLayer.Action(this,'layer'); idValue('i3');">③</span></td>
+    <td class="w2">14%</td>
+    <td class="w1"></td>
+    <td class="w2">16%</td>
+    <td class="w1"></td>
+    <td class="w2">22%</td>
+  </tr>
+  <tr>
+    <td colspan="6"><span onMouseDown="memoEdit();" id="mi3"></span></td>
+  </tr>
+  </table>
+<table id="ip4" class="w f16" cellspacing="0">
+<tr>
+    <td class="w1"><font id="i4"></font><span class="ei" onMouseDown="PopLayer.Action(this,'layer'); idValue('i4');">④</span></td>
+    <td class="w2">14%</td>
+    <td class="w1"></td>
+    <td class="w2">16%</td>
+    <td class="w1"></td>
+    <td class="w2">23%</td>
+  </tr>
+  <tr>
+    <td colspan="6"><span onMouseDown="memoEdit();" id="mi4"></span></td>
+  </tr>
+  </table>
+<table id="ip5" class="w f16" cellspacing="0">
+<tr>
+    <td class="w1"><font id="i5"></font><span class="ei" onMouseDown="PopLayer.Action(this,'layer'); idValue('i5');">⑤</span></td>
+    <td class="w2">15%</td>
+    <td class="w1"></td>
+    <td class="w2">19%</td>
+    <td class="w1"></td>
+    <td class="w2">23%</td>
+  </tr>
+  <tr>
+    <td colspan="6"><span onMouseDown="memoEdit();" id="mi5"></span></td>
+  </tr>
+</table>
+<br>
+<br>
+</div>
+<div id="layer" onClick="PopLayer.Close();">
+<table class="tb" cellspacing="0" style="background-color:#fffddd; font-size:18px">
+<tr><td class="td" onMouseDown="marking(ID,'Ｏ');">&nbsp;Ｏ&nbsp;</td><td class="td" onMouseDown="marking(ID,'Ｘ');">&nbsp;Ｘ&nbsp;</td><td class="td" onMouseDown="marking(ID,'Ｖ');">&nbsp;Ｖ&nbsp;</td><td class="td" style="color:#339900" onMouseDown="marking(ID,'？');">&nbsp;？&nbsp;</td><td class="td" style="color:#0099FF"  onMouseDown="marking(ID,'☆');">&nbsp;☆&nbsp;</td><td class="td" onMouseDown="marking(ID,'');">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td class="td" style="color:#6c54d5" onMouseDown="memoBox(ID);">&nbsp;Ｔ&nbsp;</td></tr>
+</table>
+</div>
+<iframe src="../../index.html" frameborder="0" width="0px" height="0px" onload="autoResize(this)" scrolling="no"></iframe>
+</body>
+</html>
